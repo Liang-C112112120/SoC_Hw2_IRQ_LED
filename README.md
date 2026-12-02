@@ -15,6 +15,10 @@
 <img width="631" height="790" alt="Mask Register (Address)" src="https://github.com/user-attachments/assets/a246d8d4-8a9b-4454-ab8a-7d0ff8096789" />
   
 ## 二、上板實作：
+DDR Configuration：  
+Memory Part 選 MT41K256M16 RE-125  
+Internal Vref 打勾  
+
 輸入：五顆按鈕（BTNU、BTNC、BTND、BTNL、BTNR），對應不同的中斷輸入源與LED花樣、內建的AXI TIMER，總共六個中斷來源。  
 輸出：八顆LED（LED0 ~ LED7）。  
 中斷來源與LED花樣對應：BTNU二進位計數、BTNC跑馬燈左移、BTND跑馬燈右移、BTNL全部閃爍、BTNR跑馬燈來回掃描。
